@@ -6,7 +6,7 @@ Created 2026-11-17 by Michael Szell: contact@bikenetkit.org
 
 # Tutorial
 
-Welcome to the tutorial for superblockify, part of BikeNetKit - The digital toolkit for bicycle networks.
+Welcome to the tutorial for superblockify, part of BikeNetKit - The digital toolkit for bicycle networks. This tutorial accompanies the video at [https://www.youtube.com/watch?v=xGq7aPpcwwk](https://www.youtube.com/watch?v=xGq7aPpcwwk).
 
 This tutorial shows you how to use the visualization at [bikenetkit.org](https://bikenetkit.org/superblockify/vienna_at), and what you can get out of it. We demonstrate superblockify for the example city of Vienna, the capital of Austria.
 
@@ -18,7 +18,7 @@ A Superblock is a neighborhood of calm streets, where cars are not allowed to dr
 First, go to [https://bikenetkit.org/superblockify/vienna_at](https://bikenetkit.org/superblockify/vienna_at). Pull the play bar on the bottom back to zero. This resets the visualization:  
 ![](media/playbar_zero.png){width=290px}
 
-The map now looks like this, showing the street network in grey:
+The map now looks like this, showing the street network in grey:  
 ![](media/superblockify_map_empty.png){width=100%}
 
 # Superblockifying the city

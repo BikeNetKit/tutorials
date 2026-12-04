@@ -6,7 +6,7 @@ Created 2026-11-17 by Michael Szell: contact@bikenetkit.org
 
 # Tutorial
 
-Welcome to the tutorial for FixBikeNet, part of BikeNetKit - The digital toolkit for bicycle networks.
+Welcome to the tutorial for FixBikeNet, part of BikeNetKit - The digital toolkit for bicycle networks. This tutorial accompanies the video at [https://www.youtube.com/watch?v=Tt2-RIgTZUA](https://www.youtube.com/watch?v=Tt2-RIgTZUA).
 
 This tutorial shows you how to use the visualization at [bikenetkit.org](https://bikenetkit.org/fixbikenet/copenhagen_dk), and what you can get out of it. We demonstrate FixBikeNet for the example city of Copenhagen, the capital of Denmark (where also FixBikeNet was developed).
 

@@ -6,7 +6,7 @@ Created 2026-11-20 by Michael Szell: contact@bikenetkit.org
 
 # Tutorial
 
-Welcome to the tutorial for SortBikeNet, part of BikeNetKit - The digital toolkit for bicycle networks.
+Welcome to the tutorial for SortBikeNet, part of BikeNetKit - The digital toolkit for bicycle networks. This tutorial accompanies the video at [https://www.youtube.com/watch?v=MBds-RGNr-0](https://www.youtube.com/watch?v=MBds-RGNr-0).
 
 This tutorial shows you how to use the visualization at [bikenetkit.org](https://bikenetkit.org/sortbikenet/paris_fr), and what you can get out of it. We demonstrate SortBikeNet for the example city of Paris, the capital of France.
 
