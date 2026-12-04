@@ -6,7 +6,7 @@ Created 2026-10-22 by Michael Szell: contact@bikenetkit.org
 
 # Tutorial
 
-Welcome to the tutorial for GrowBikeNet, part of BikeNetKit - The digital toolkit for bicycle networks.
+Welcome to the tutorial for GrowBikeNet, part of BikeNetKit - The digital toolkit for bicycle networks. This tutorial accompanies the video at [https://www.youtube.com/watch?v=UAy7mz9vbZU](https://www.youtube.com/watch?v=UAy7mz9vbZU).
 
 This tutorial shows you how to use the visualization at [bikenetkit.org](https://bikenetkit.org/growbikenet/podgorica_me), and what you can get out of it. We demonstrate GrowBikeNet for the example city of Podgorica, the capital of Montenegro.
 
